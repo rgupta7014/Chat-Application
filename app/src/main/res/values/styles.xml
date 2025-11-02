@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Use Material 3 -->
+    <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your colors -->
+        <item name="colorPrimary">#03b9ab</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#018786</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+
+</resources>
